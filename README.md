@@ -42,7 +42,7 @@ Cada ejercicio dispone de un archivo independiente con extensión `.sql`, lo que
 
 ## Autora
 
-Lucía García
+Lucía García Montero
 
 Interés profesional en análisis de datos, Business Intelligence y gestión de bases de datos.
 
