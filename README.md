@@ -1,17 +1,48 @@
-# Big Data IV - SQL y Bases de Datos
 
-Alumna: Lucía García
+# SQL Portfolio
 
-Curso: 2026/2027
+Repositorio dedicado a la práctica y aplicación de SQL para la gestión, consulta y análisis de bases de datos relacionales.
 
-Este repositorio contiene los ejercicios de las tres prácticas del Tema 4 de SQL y Bases de Datos.
+El objetivo es desarrollar y demostrar conocimientos de SQL mediante ejercicios de dificultad progresiva, trabajando con diferentes bases de datos y técnicas de consulta.
 
-## Contenido
+## Tecnologías y herramientas
 
-- Practica 1: ejercicios de la primera práctica.
-- Practica 2: ejercicios de la segunda práctica.
-- Practica 3: ejercicios de la tercera práctica.
+- SQL
+- SQLite
+- Visual Studio Code
+- Git y GitHub
 
-Cada carpeta contiene los ejercicios correspondientes en archivos individuales con extensión .sql.
+## Conocimientos aplicados
 
-Las prácticas se han realizado utilizando Visual Studio Code y SQLite.# Practicas_1_2_3_sql
+- Consultas y selección de datos (SELECT).
+- Filtrado y ordenación de registros.
+- Funciones de agregación y agrupación de datos.
+- Creación y modificación de tablas.
+- Inserción, actualización y eliminación de registros.
+- Relaciones entre tablas mediante JOIN.
+- Subconsultas.
+- Expresiones condicionales (CASE).
+- Common Table Expressions (CTE).
+- Tratamiento de valores nulos.
+- Detección y corrección de errores en consultas SQL.
+
+## Bases de datos
+
+| Base de datos | Descripción |
+|---|---|
+| World | Información geográfica y demográfica de países, ciudades e idiomas. |
+| Moviebig | Información sobre películas, presupuestos, valoraciones e idiomas. |
+| Crash | Registros históricos de accidentes aéreos. |
+
+## Organización del repositorio
+
+Los ejercicios se encuentran dentro de la carpeta `sql`, organizados por prácticas y nivel de dificultad.
+
+Cada ejercicio dispone de un archivo independiente con extensión `.sql`, lo que facilita su consulta y ejecución.
+
+## Autora
+
+Lucía García
+
+Interés profesional en análisis de datos, Business Intelligence y gestión de bases de datos.
+
